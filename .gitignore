@@ -2,3 +2,5 @@ code.txt
 cookie
 .vscode
 target
+venv
+.venv
