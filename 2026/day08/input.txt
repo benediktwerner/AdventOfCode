@@ -1,0 +1,3 @@
+Seed: gsvckrtf
+Password start: 1476
+Password length: 16
